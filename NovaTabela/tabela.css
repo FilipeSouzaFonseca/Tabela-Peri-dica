@@ -1,0 +1,68 @@
+table{
+    margin: auto;
+    width: 90%;
+    height: 100vh;
+    border-collapse: collapse;
+}
+td{
+    text-align: center;
+    margin: 0%;
+    width: 5vh;
+    height: 8hv;
+  
+
+
+}
+.hidrogenio{
+background-color: rgb(92, 221, 92);
+border: solid 2px;
+
+   
+}
+.Metalalcalino{
+    background-color: #F2C55C;
+    border: solid 2px;
+}
+.alcalinoterroso{
+    border: solid 2px;
+    background-color: #E6E05A;
+    
+}
+.semimetais{
+    border:solid 2px;
+    background-color: #7CC7BE;
+}
+.naometais{
+    border: solid 2px;
+    background-color: #B9DB6A;
+
+}
+.halogenio{
+    border: solid 2px;
+    background-color: #44bbf1;
+}
+.gasesnobre{
+    border: solid 2px;
+    background-color: #7FB4DA;
+}
+h2{
+    margin: 0;
+}
+.metal{
+    border: solid 2px;
+    background-color: #E9A3A3;
+}
+.meta{
+    border: solid 2px;
+    background-color: #9ED3DA;
+}
+.actinidios{
+    border: solid 2px;
+    background-color: #D9B3C9;
+}
+.lantanidios {
+    background-color: #9ED3DA;
+    border: solid 2px;
+
+}
+
